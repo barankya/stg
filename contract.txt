@@ -1,1 +1,1 @@
-{"version": "1.1.1", "new_features": ["The buyer's name now shows correctly on ESX servers.", "Improved security and validation for vehicle transfers.", "Added Korean and Czech translations."]}
+{"version": "1.1.1", "new_features": ["The buyer's name now shows correctly on ESX servers.", "Improved security and validation for vehicle transfers.", "Vehicle images now load online and show on ESX too, much smaller download.", "Added Korean and Czech translations."]}
