@@ -1,1 +1,8 @@
-{"version": "1.0.0", "new_features": []}
+{
+  "version": "1.0.1",
+  "new_features": [
+    "Fixed the Flip Radio screen disappearing after changing its color",
+    "Radio and jammer screens now stay readable in snowy weather",
+    "Added Config.Animations.ArmedShoulder, the chosen talk animation now also plays while holding a weapon"
+  ]
+}
