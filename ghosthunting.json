@@ -1,4 +1,9 @@
 {
-  "version": "1.0.0",
-  "new_features": []
+  "version": "1.0.1",
+  "new_features": [
+    "Added qb-inventory support",
+    "Added ox_target and qb-target support for the dealer and the codex",
+    "Inventory and target files are now open to edit for other inventories or targets",
+    "Performance improvements, the script now rests fully away from the ghost zones"
+  ]
 }
