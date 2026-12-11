@@ -1,1 +1,10 @@
-{"version": "1.0.0", "new_features": []}
+{
+  "version": "1.0.1",
+  "new_features": [
+    "Fixed ATM robbery options not showing on ATMs and the target error when looking at one",
+    "Fixed Fleeca and Pacific Standard jobs ending as soon as the vault opened, which blocked the inner gates",
+    "Added Config.MinCops for the police needed to take a heist job",
+    "Added jg-vehiclekeys, MrNewbVehicleKeys, Renewed-Vehiclekeys and msk_vehiclekeys support",
+    "Added Ukrainian translation"
+  ]
+}
