@@ -5,6 +5,6 @@
     "Fixed Fleeca and Pacific Standard jobs ending as soon as the vault opened, which blocked the inner gates",
     "Added Config.MinCops for the police needed to take a heist job",
     "Added jg-vehiclekeys, MrNewbVehicleKeys, Renewed-Vehiclekeys and msk_vehiclekeys support",
-    "Added Ukrainian translation"
+    "Added Ukrainian, Russian, Bulgarian, Romanian and Hungarian translations"
   ]
 }
