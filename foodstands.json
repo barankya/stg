@@ -1,4 +1,7 @@
 {
-  "version": "1.0.0",
-  "new_features": []
+  "version": "1.0.1",
+  "new_features": [
+    "Fixed a client crash that could happen when taking a stand out of the depot",
+    "Stand logo and menu screens are now reused instead of being recreated every time you walk up to a stand"
+  ]
 }
