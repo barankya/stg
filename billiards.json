@@ -1,11 +1,8 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "new_features": [
-    "Performance improvements",
-    "The top down camera now stays under low ceilings in MLOs and shells",
-    "Added a Take Your Shot hint to the controls bar when it is your turn",
-    "Added ACE admin permission and qbcore.admin / qbcore.god groups for /pooladmin",
-    "Added client exports for custom target and menu systems",
-    "The table manager waypoint button is now a teleport button"
+    "Fixed Take Your Shot not showing in 8-ball and 9-ball on tables from MLOs and map mods",
+    "Fixed the second player sometimes not being able to join a game on those tables",
+    "Added a 'custom' target option that turns off both the target and the [E] prompt for custom menus"
   ]
 }
