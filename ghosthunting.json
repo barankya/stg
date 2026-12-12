@@ -1,9 +1,11 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "new_features": [
-    "Added qb-inventory support",
-    "Added ox_target and qb-target support for the dealer and the codex",
-    "Inventory and target files are now open to edit for other inventories or targets",
-    "Performance improvements, the script now rests fully away from the ghost zones"
+    "The Sound Detector now picks up every ghost, choose which ones in the config with Detector = true/false",
+    "Fixed the Sound Detector screen staying blank or showing placeholder text",
+    "Device screens stay readable in snow",
+    "Spectral Endurance bar now hides when the goggles come off",
+    "Ghost zone blips only show on the minimap when nearby",
+    "Fixed a crash when the script was restarted with ghosts or equipment around"
   ]
 }
