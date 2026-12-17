@@ -1,11 +1,7 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "new_features": [
-    "Customers can now pick how many units they buy at once, so ammunition no longer sells one round at a time.",
-    "The purchase button and confirmation now read 'Purchase Item' for anything that is not a weapon.",
-    "License exam fees are now paid into the shop safe and appear in the finance history.",
-    "Every GTA weapon is now predefined in shared/weapons.lua, so adding one to the market only needs a price.",
-    "Added Machine Guns, Heavy Weapons and Throwables as ready to use categories.",
-    "Fixed the knife using an invalid prop model, it now shows up on the shelf."
+    "New optional setting: the shooting range and the license exam can also work at shops nobody owns. Off by default, the fees there go to no safe.",
+    "Added Czech, Korean, Ukrainian, Russian, Bulgarian, Romanian and Hungarian, 22 languages in total."
   ]
 }
