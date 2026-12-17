@@ -1,8 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "new_features": [
-    "Fixed the Flip Radio screen disappearing after changing its color",
-    "Radio and jammer screens now stay readable in snowy weather",
-    "Added Config.Animations.ArmedShoulder, the chosen talk animation now also plays while holding a weapon"
+    "You can now talk while the radio screen is open: radio push to talk and normal voice both work",
+    "Other players now see the radio in your hand while you use its screen",
+    "Walking with the radio open is now instant, no more delay when you start or stop moving",
+    "Added Ukrainian, Russian, Bulgarian, Romanian and Hungarian, 22 languages in total"
   ]
 }
