@@ -1,1 +1,12 @@
-1.0.2
+{
+  "version": "1.0.3",
+  "new_features": [
+    "Fixed the guitar case leaving a ghost copy behind",
+    "Donations now go straight to the performer's cash",
+    "The guitar item is taken on place and given back on pick up",
+    "Fixed other players not hearing your second song",
+    "Security fixes for donations, money and XP",
+    "stg_lib support, works on qbox, qb-core and esx",
+    "22 languages, stg_lib and oxmysql are now required"
+  ]
+}

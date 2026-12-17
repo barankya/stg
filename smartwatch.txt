@@ -1,1 +1,13 @@
-1.0.0
+{
+  "version": "1.1.0",
+  "new_features": [
+    "Rebuilt with stg_lib support, works on qbox, qb-core and esx",
+    "Own app icons and a new space wallpaper, no more real-world brand logos or apps",
+    "New YouTube link music app with queue",
+    "New calculator, contacts, recent calls, messages, health and settings screens",
+    "Snake game, silent mode and airplane mode",
+    "pma-voice and saltychat support for calls",
+    "Old numbers, contacts, messages and calls move to the new tables automatically",
+    "22 languages, stg_lib is now required"
+  ]
+}

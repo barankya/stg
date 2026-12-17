@@ -1,6 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "new_features": [
-    "Removed leftover test commands from the release build."
+    "New Config.ForcedJump option to make capturing optional",
+    "Czech, Korean, Ukrainian, Russian, Bulgarian, Romanian and Hungarian added, 22 languages in total"
   ]
 }
