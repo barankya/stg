@@ -1,13 +1,10 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "new_features": [
-    "Config change: blip settings now live only in Config.Blips. The per-station 'blip' lines were removed from Config.Stations and a new 'nearestOnly' option was added. Copy your settings over instead of overwriting the file.",
-    "Fixed the blip scale setting having no effect on gas station blips.",
-    "New 'nearestOnly' option: only the closest gas station shows on the minimap, while every station stays visible on the pause map.",
-    "Owned stations now use their own blip icon and color, and the blip updates instantly when a station is bought or sold.",
-    "Every message is now translatable. Delivery objectives, car wash, helipad and dock fueling, jerrycan shop, server messages and transaction history no longer show up in English.",
-    "Added Czech and Korean languages.",
-    "Gallon servers: the price update message and unit labels now show the correct unit.",
-    "Fixed the unlock pump popup text not being translated."
+    "Resource size cut from 175 MB to 5 MB. Vehicle images now load from FiveM, with a local fallback.",
+    "New Config.Theme line: change the UI accent color and panel background with one setting. Optional, old configs keep the default green.",
+    "Clear out of stock messages: players now see when a station has no fuel left or how much is left, instead of a generic error.",
+    "Security: station deposits and withdrawals, siphon rewards and helipad/dock fuel prices are now validated on the server.",
+    "Fixed jerrycan refill/refund and siphon item checks on QBCore inventories."
   ]
 }
