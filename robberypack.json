@@ -1,10 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "new_features": [
-    "Fixed ATM robbery options not showing on ATMs and the target error when looking at one",
-    "Fixed Fleeca and Pacific Standard jobs ending as soon as the vault opened, which blocked the inner gates",
-    "Added Config.MinCops for the police needed to take a heist job",
-    "Added jg-vehiclekeys, MrNewbVehicleKeys, Renewed-Vehiclekeys and msk_vehiclekeys support",
-    "Added Ukrainian, Russian, Bulgarian, Romanian and Hungarian translations"
+    "Big performance pass, the pack now uses noticeably less resmon",
+    "Vault doors now accept more than one model, so custom Fleeca maps with their own vault doors work",
+    "Added an optional /payphone command that marks the closest payphone on your map",
+    "Stash houses now always have at least one big item to carry out",
+    "Fixed not being able to hotwire a car while sitting in its driver seat",
+    "Fixed guards of a new armored truck sometimes refusing to surrender",
+    "Fixed vehicle missions going on cooldown when they could not start"
   ]
 }
