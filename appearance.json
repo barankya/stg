@@ -1,4 +1,10 @@
 {
-  "version": "1.0.0",
-  "new_features": []
+  "version": "1.0.1",
+  "new_features": [
+    "The minimap is now handled by your HUD, so it no longer conflicts with it after closing the menu.",
+    "Added compatibility with scripts that use qb-clothing or illenium-appearance exports.",
+    "Existing qb-clothing skins are now loaded automatically.",
+    "Fixed a rare error when a saved clothing item no longer exists on the server.",
+    "Added Ukrainian, Russian, Bulgarian, Romanian and Hungarian languages."
+  ]
 }

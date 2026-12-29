@@ -1,4 +1,7 @@
 {
-  "version": "1.0.0",
-  "new_features": []
+  "version": "1.0.1",
+  "new_features": [
+    "The minimap is now handled by your HUD, so it no longer conflicts with it after spawning.",
+    "Added Ukrainian, Russian, Bulgarian, Romanian and Hungarian languages."
+  ]
 }

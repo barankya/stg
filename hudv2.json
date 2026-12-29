@@ -1,8 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "new_features": [
-    "Admins can save their HUD layout as the server default from the HUD editor.",
-    "Players without their own layout now start with the server default layout.",
-    "Reset Positions now brings players back to the server default layout."
+    "Fixed the minimap not showing in vehicles when the map setting is In Car.",
+    "Fixed the minimap sometimes appearing oversized right after joining the server.",
+    "The minimap now adjusts itself when the game resolution changes.",
+    "Added Ukrainian, Russian, Bulgarian, Romanian and Hungarian languages."
   ]
 }
